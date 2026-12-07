@@ -1,0 +1,6 @@
+Fold,Selected Model,Accuracy,Balanced Accuracy,Precision,Sensitivity,Specificity,Macro F1,TN,FP,FN,TP
+1,Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,2,0,0,171
+2,Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,3,0,0,170
+3,Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,2,0,0,170
+4,Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,2,0,0,170
+5,Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,2,0,0,170

@@ -1,0 +1,8 @@
+Model,Accuracy,Balanced Accuracy,Precision,Sensitivity,Specificity,Macro F1,TN,FP,FN,TP
+Logistic Regression,1.0,1.0,1.0,1.0,1.0,1.0,11,0,0,851
+Ridge Classifier,1.0,1.0,1.0,1.0,1.0,1.0,11,0,0,851
+KNN,1.0,1.0,1.0,1.0,1.0,1.0,11,0,0,851
+Random Forest,1.0,1.0,1.0,1.0,1.0,1.0,11,0,0,851
+SVM,1.0,1.0,1.0,1.0,1.0,1.0,11,0,0,851
+XGBoost,1.0,1.0,1.0,1.0,1.0,1.0,11,0,0,851
+Majority Baseline,0.9872389791183295,0.5,0.9872389791183295,1.0,0.0,0.4967892586106246,0,11,0,851

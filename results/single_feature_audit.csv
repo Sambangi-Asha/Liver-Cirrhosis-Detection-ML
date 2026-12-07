@@ -1,0 +1,28 @@
+Feature,Balanced Accuracy
+Total Bilirubin    (mg/dl),0.9911868390129259
+Duration of alcohol consumption(years),0.964159811985899
+Direct    (mg/dl),0.9606345475910694
+SGOT/AST      (U/L),0.8918918918918919
+Polymorphs  (%),0.881903642773208
+Hemoglobin  (g/dl),0.8678025851938895
+Diabetes Result,0.8531139835487662
+SGPT/ALT (U/L),0.8290246768507639
+Basophils  (%),0.8225616921269094
+Obesity,0.799647473560517
+Indirect     (mg/dl),0.7861339600470035
+PCV  (%),0.7627924367054801
+Total Count,0.7585193889541715
+Hepatitis C infection,0.7494391624826408
+Hepatitis B infection,0.7400384574297618
+AL.Phosphatase      (U/L),0.7153616066659545
+Systolic_BP,0.6779724388420041
+Gender,0.6669693408823844
+Diastolic_BP,0.6615212049994659
+Family history of cirrhosis/ hereditary,0.6506783463305202
+Eosinophils   (%),0.6205533596837944
+Type of alcohol consumed,0.6006302745433181
+Lymphocytes  (%),0.5925648969127231
+Age,0.556137164832817
+MCV   (femtoliters/cell),0.47639141117401984
+Total Protein     (g/dl),0.4634654417263113
+Monocytes   (%),0.34414058327101804

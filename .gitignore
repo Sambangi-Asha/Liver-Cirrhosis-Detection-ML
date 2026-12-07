@@ -1,0 +1,46 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Private datasets
+data/*
+!data/README.md
+
+# Model files pending redistribution permission
+*.pkl
+*.joblib
+model/input_schema.json
+
+# Original and backup files
+/app.py
+/demo.py
+/src/dataprep.py
+/src/performancetesting.py
+*_backup.py
+*_backup.csv
+
+# Sensitive information
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
